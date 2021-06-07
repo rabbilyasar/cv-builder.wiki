@@ -1,5 +1,3 @@
-## How to use git to push and pull changes
-
 ### Steps to do before starting work everyday.
 
 Step 1.
